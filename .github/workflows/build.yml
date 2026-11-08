@@ -17,7 +17,7 @@ jobs:
 
       - name: Download Gradle 8.10.2 (with retries)
         run: |
-          curl -fsSL --retry 5 --retry-delay 15 --retry-all-errors \
+          curl -fsSL --retry 12 --retry-delay 15 --retry-all-errors \
             -o /tmp/gradle.zip https://downloads.gradle.org/distributions/gradle-8.10.2-bin.zip
           sudo unzip -q /tmp/gradle.zip -d /opt
           echo "/opt/gradle-8.10.2/bin" >> "$GITHUB_PATH"
