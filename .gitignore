@@ -5,3 +5,6 @@ local.properties
 *.iml
 /apk/
 /screenshots/
+/out/
+config.bat
+node_modules
